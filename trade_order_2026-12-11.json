@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-11",
+  "market_trend": "中立",
+  "market_caution": false,
+  "buy": [
+    {
+      "code": "6555",
+      "name": "MS&Consulting Co., Ltd.",
+      "shares": "202",
+      "order_type": "指値",
+      "price": "493",
+      "stop_loss": "456",
+      "take_profit": "604"
+    },
+    {
+      "code": "9432",
+      "name": "NTT, Inc.",
+      "shares": "568",
+      "order_type": "指値",
+      "price": "176",
+      "stop_loss": "163",
+      "take_profit": "216"
+    },
+    {
+      "code": "4307",
+      "name": "Nomura Research Institute, Ltd.",
+      "shares": "13",
+      "order_type": "指値",
+      "price": "7191",
+      "stop_loss": "6652",
+      "take_profit": "8809"
+    },
+    {
+      "code": "6532",
+      "name": "Baycurrent, Inc.",
+      "shares": "7",
+      "order_type": "指値",
+      "price": "14285",
+      "stop_loss": "13214",
+      "take_profit": "17499"
+    },
+    {
+      "code": "7741",
+      "name": "HOYA Corporation",
+      "shares": "4",
+      "order_type": "指値",
+      "price": "24625",
+      "stop_loss": "22778",
+      "take_profit": "30166"
+    }
+  ],
+  "sell": []
+}
